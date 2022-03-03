@@ -11,6 +11,15 @@
 >I can preview of all actions in application. I can create places and events for other users. I can delete and edit all data in application and have history information of it.
 ***
 ## Functional description
+### Architecture
+> Application is build based on multi-layer architecture. See structure bellow:
+
+![image](https://user-images.githubusercontent.com/26827114/156608838-7992f9d2-94c8-4127-a374-7906cfbd357a.png)
+* API - Entry point to system. All controllers with methods are defined/configured here
+* Application - Business logic layer - definition of all usecases in system
+* Implementation - Implementation layer for all usecases
+* Domain - Layer where all domain objects are defined
+* DataAccess - Connection to database, configuration for database
 ### Functions
 1. CRUD operations for Users
 2. CRUD operations for Roles
