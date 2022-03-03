@@ -5,10 +5,10 @@
 > API application where you can register your event-place and create events. Public users can get information about events and make reservation for them.
 
 ### User story:
->I can preview, search or filter places and events and make reservation for one or more event. 
+>I want to have preview, to search or filter places and events and make reservation for one or more event. 
 
 ### Admin story:
->I can preview of all actions in application. I can create places and events for other users. I can delete and edit all data in application and have history information of it.
+>I want to preview all actions in application. I want to create places and events for other users. I want to have option delete and edit all data in application and have history information of it.
 ***
 ## Functional description
 ### Architecture
