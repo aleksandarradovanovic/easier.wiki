@@ -1,4 +1,4 @@
-#Welcom to wiki page of application for reservation tickets or events.
+# Welcome to wiki page of application for reservation tickets or events.
 
 ## General description:
 ### Application description:
