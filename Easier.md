@@ -35,7 +35,7 @@
 12. Interrupt all requests sent to system and check whether they have valid token.
 13. Allow actions only if user has a valid role for that action
 14. Validate all critical params sent to system(Fluent validation)
-15. Map all domain objects to DTO objects using AutoMapper
+15. Map domain objects to DTO objects and opposite using AutoMapper
 16. Preview/test all API methods using Swagger UI
 17. Exposed method for creating initial DB data(Find url bellow)
 ### Database diagram:
